@@ -1,0 +1,28 @@
+﻿@model List<Doctor>
+<h1>Doctores SQL Server y Oracle Di</h1>
+
+
+<table class="table-bordered">
+    <thead>
+        <tr>
+            <th>Id</th>
+            <th>Apellido</th>
+            <th>Especialidad</th>
+            <th>Salario</th>
+            <th>Hospital</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach(Doctor doctor in Model)
+        {
+            <tr>
+                <td>@doctor.IdDoctor</td>
+                <td>@doctor.Apellido</td>
+                <td>@doctor.Especialidad</td>
+                <td>@doctor.Salario</td>
+                <td>@doctor.IdHospital</td>
+            </tr>
+        }
+    </tbody>
+</table>
+<a  asp-controller="Doctores" asp-action="Create">Create</a>
