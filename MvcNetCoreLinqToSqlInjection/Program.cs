@@ -3,7 +3,9 @@ using MvcNetCoreLinqToSqlInjection.Respositories;
 
 var builder = WebApplication.CreateBuilder(args);
 //Nota ñps repos suelen ir como Transient
-builder.Services.AddTransient<RepositoryDoctoresSQLServer>();
+builder.Services.AddTransient<IRepositoryDoctores, RepositoryDoctoresOracle>();
+//builder.Services.AddTransient<IRepositoryDoctores, RepositoryDoctoresSQLServer>();
+
 
 Coche car = new Coche();
 car.Marca = "PONTIAC";

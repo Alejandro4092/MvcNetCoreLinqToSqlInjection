@@ -10,6 +10,7 @@
             <th>Especialidad</th>
             <th>Salario</th>
             <th>Hospital</th>
+            <th></th>
         </tr>
     </thead>
     <tbody>
@@ -21,8 +22,11 @@
                 <td>@doctor.Especialidad</td>
                 <td>@doctor.Salario</td>
                 <td>@doctor.IdHospital</td>
+                <td><a asp-controller="Doctores" asp-action="Delete" asp-route-iddoctor="@doctor.IdDoctor">Delete</a></td>
+                <td><a asp-controller="Doctores" asp-action="Update" asp-route-iddoctor="@doctor.IdDoctor">Update</a></td>
             </tr>
         }
     </tbody>
 </table>
 <a  asp-controller="Doctores" asp-action="Create">Create</a>
+<a asp-controller="Doctores" asp-action="DoctoresEspecialidad">buscar</a>
